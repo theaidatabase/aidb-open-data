@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "AIDb: The AI Database"
+type: dataset
+authors:
+  - name: "TheAIDatabase.com (AIDb)"
+version: "v2026.12.15c"
+date-released: "2026-12-15"
+url: "https://theaidatabase.com"
+license: CC-BY-4.0
+abstract: "A source-backed directory of 2,200 AI models, products and platforms from 438 makers, including retired systems, with status, release dates, capabilities, licences, pricing and last-verified dates."
+keywords:
+  - AI models
+  - model catalog
+  - model lifecycle
+references:
+  - type: dataset
+    title: "Data on AI models"
+    authors:
+      - name: "Epoch AI"
+    url: "https://epoch.ai"
+    license: CC-BY-4.0

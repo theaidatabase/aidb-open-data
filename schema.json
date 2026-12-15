@@ -1,0 +1,217 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "AIDb model record",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "name",
+  "status",
+  "vendor",
+  "type",
+  "entry_kind",
+  "jurisdiction",
+  "release_year",
+  "release_date",
+  "context_window",
+  "knowledge_cutoff",
+  "ceo",
+  "key_staffers",
+  "description",
+  "capabilities",
+  "open_source",
+  "open_source_detail",
+  "license",
+  "free_tier",
+  "free_tier_detail",
+  "stock_status",
+  "subscription_cost",
+  "deployment",
+  "x_handle",
+  "aidb_rating",
+  "score_basis",
+  "data_completeness",
+  "last_verified",
+  "primary_source",
+  "vendor_founded",
+  "bottom_line"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "description": "Stable AIDb id; the model page is https://theaidatabase.com/m/{id}.html"
+  },
+  "name": {
+   "type": "string",
+   "description": "Name as the maker writes it"
+  },
+  "status": {
+   "type": "string",
+   "description": "Released, Preview, Restricted Preview, Early Access, Deprecated (maker announced retirement; still works) or Retired (shut down, withdrawn or no longer maintained)",
+   "enum": [
+    "Released",
+    "Preview",
+    "Restricted Preview",
+    "Early Access",
+    "Deprecated",
+    "Retired"
+   ]
+  },
+  "vendor": {
+   "type": "string",
+   "description": "The maker"
+  },
+  "type": {
+   "type": "string",
+   "description": "AIDb category (LLM, Multimodal LLM, Image Generation and others)"
+  },
+  "entry_kind": {
+   "type": "string",
+   "description": "AI model, AI product or Platform",
+   "enum": [
+    "AI model",
+    "AI product",
+    "Platform"
+   ]
+  },
+  "jurisdiction": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Where the maker is based"
+  },
+  "release_year": {
+   "type": "integer",
+   "description": "Release year"
+  },
+  "release_date": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Release date as the maker published it (YYYY-MM-DD); null when no maker page gives one"
+  },
+  "context_window": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Context window in tokens as the maker documents it"
+  },
+  "knowledge_cutoff": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Training-data cutoff the maker states (YYYY, YYYY-MM or YYYY-MM-DD)"
+  },
+  "ceo": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "The maker's chief executive or stated leader"
+  },
+  "key_staffers": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Named leadership as published by the maker"
+  },
+  "description": {
+   "type": "string",
+   "description": "What the maker documents the model does, with the maker's own figures (up to 500 characters)"
+  },
+  "capabilities": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Any of: app, image_generation, video_generation, audio_generation, music_generation, voice_chat, dictation, pdf_generation, spreadsheet_generation"
+  },
+  "open_source": {
+   "type": "boolean",
+   "description": "True when weights or code are released (fully or partly)"
+  },
+  "open_source_detail": {
+   "type": "string",
+   "description": "Yes, Partial (part open, or a research-only licence) or No; empty when unchecked"
+  },
+  "license": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Licence of the model or product (SPDX id, the maker's own licence name, or Proprietary)"
+  },
+  "free_tier": {
+   "type": "boolean",
+   "description": "True when the maker offers free use"
+  },
+  "free_tier_detail": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Yes, Yes (limited), No, Unknown or N/A (research or internal model)"
+  },
+  "stock_status": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Listed share status with ticker, or private status"
+  },
+  "subscription_cost": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Current pricing in the maker's own units, as of last_verified"
+  },
+  "deployment": {
+   "type": "string",
+   "description": "Cloud, self-hosted or on-device, and where"
+  },
+  "x_handle": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "The maker's X account"
+  },
+  "aidb_rating": {
+   "type": "integer",
+   "description": "AIDb's editorial rating 1-10: Capability 50%, Currency 20%, Access 15%, Significance 15%, rounded half-up"
+  },
+  "score_basis": {
+   "type": "string",
+   "description": "The four component scores behind the rating"
+  },
+  "data_completeness": {
+   "type": "number",
+   "description": "Share of the row filled from sources (0-1)"
+  },
+  "last_verified": {
+   "type": "string",
+   "description": "Date AIDb last checked the row against the maker's pages (YYYY-MM-DD)"
+  },
+  "primary_source": {
+   "type": "string",
+   "description": "The maker page the row rests on"
+  },
+  "vendor_founded": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Year the maker was founded, from its own pages"
+  },
+  "bottom_line": {
+   "type": "string",
+   "description": "AIDb's one-line summary, written only from the facts in the row (up to 170 characters)"
+  }
+ }
+}
