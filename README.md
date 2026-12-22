@@ -20,9 +20,9 @@ configs:
 
 # AIDb: The AI Database (open-data mirror)
 
-A source-backed directory of 2,998 AI models, products and platforms from 672 makers, from 1950 to 2026, including retired systems. Each record gives the maker, status (including Deprecated and Retired), release date, capabilities, licence, pricing, deployment, a plain-language bottom line and the date AIDb last checked it against the maker's own pages.
+A source-backed directory of 3,941 AI models, products and platforms from 822 makers, from 1950 to 2026, including retired systems. Each record gives the maker, status (including Deprecated and Retired), release date, capabilities, licence, pricing, deployment, a plain-language bottom line and the date AIDb last checked it against the maker's own pages.
 
-This is a mirror of the public dataset at [TheAIDatabase.com](https://theaidatabase.com). Release `v2026.12.22g`, generated 2026-12-22.
+This is a mirror of the public dataset at [TheAIDatabase.com](https://theaidatabase.com). Release `2026.12.22j`, generated 2026-12-22.
 
 ## Files
 
@@ -36,8 +36,8 @@ This is a mirror of the public dataset at [TheAIDatabase.com](https://theaidatab
 
 ## Contents
 
-- Entry kinds: 2,623 AI model, 333 AI product, 42 Platform
-- Status: 2,622 Released, 229 Retired, 63 Preview, 50 Deprecated, 26 Restricted Preview, 8 Early Access
+- Entry kinds: 3,566 AI model, 333 AI product, 42 Platform
+- Status: 3,545 Released, 243 Retired, 63 Preview, 56 Deprecated, 26 Restricted Preview, 8 Early Access
 
 ## Fields
 
@@ -95,7 +95,7 @@ Discovery data credit: Epoch AI, "Data on AI models", published online at epoch.
 
 See `CITATION.cff`, or:
 
-> AIDb: The AI Database. TheAIDatabase.com, 2026. Release v2026.12.22g. https://theaidatabase.com
+> AIDb: The AI Database. TheAIDatabase.com, 2026. Release 2026.12.22j. https://theaidatabase.com
 
 ## Updates
 
