@@ -4,8 +4,8 @@ title: "AIDb: The AI Database"
 type: dataset
 authors:
   - name: "TheAIDatabase.com (AIDb)"
-version: "v2026.12.22m"
-date-released: "2026-12-22"
+version: "v2026.12.23a"
+date-released: "2026-12-23"
 url: "https://theaidatabase.com"
 license: CC-BY-4.0
 abstract: "A source-backed directory of 3,959 AI models, products and platforms from 810 makers, including retired systems, with status, release dates, capabilities, licences, pricing and last-verified dates."
