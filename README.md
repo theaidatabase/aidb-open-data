@@ -22,7 +22,7 @@ configs:
 
 A source-backed directory of 11,379 AI models, products and platforms from 2,312 makers, from 1950 to 2026, including retired systems. Each record gives the maker, status (including Deprecated and Retired), release date, capabilities, licence, pricing, deployment, a plain-language bottom line and the date AIDb last checked it against the maker's own pages.
 
-This is a mirror of the public dataset at [TheAIDatabase.com](https://theaidatabase.com). Release `v2026.12.25a`, generated 2026-12-25.
+This is a mirror of the public dataset at [TheAIDatabase.com](https://theaidatabase.com). Release `v2026.12.25b`, generated 2026-12-25.
 
 ## Files
 
@@ -95,7 +95,7 @@ Discovery data credit: Epoch AI, "Data on AI models", published online at epoch.
 
 See `CITATION.cff`, or:
 
-> AIDb: The AI Database. TheAIDatabase.com, 2026. Release v2026.12.25a. https://theaidatabase.com
+> AIDb: The AI Database. TheAIDatabase.com, 2026. Release v2026.12.25b. https://theaidatabase.com
 
 ## Updates
 
